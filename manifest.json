@@ -1,0 +1,9 @@
+{
+  "name": "ValidUserFix",
+  "description": "Fix Unknown User mentions in Revenge",
+  "authors": [
+    { "name": "xe", "id": "1255889125760827515" }
+  ],
+  "main": "index.js",
+  "vendetta": { "icon": "icon-user" }
+}
